@@ -1,21 +1,25 @@
 {
- "key": "341ca682",
- "stars": 5,
- "contributions": 13,
- "repos": 5,
+ "key": "f1a730ae",
+ "stars": 6,
+ "contributions": 25,
+ "repos": 6,
  "followers": 79,
  "languages": [
   [
    "CSS",
-   698858
+   719676
+  ],
+  [
+   "TypeScript",
+   228300
   ],
   [
    "HTML",
-   113465
+   115196
   ],
   [
    "JavaScript",
-   18048
+   21178
   ],
   [
    "Python",
@@ -104,7 +108,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 12,
     "day": 21,
     "today": true
    },
@@ -116,10 +120,19 @@
   ]
  ],
  "streak": {
-  "current": 2,
-  "longest": 2
+  "current": 3,
+  "longest": 3
  },
  "pins": [
+  {
+   "name": "ascii",
+   "url": "https://github.com/csharpmf/ascii",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
   {
    "name": "dots",
    "url": "https://github.com/csharpmf/dots",
@@ -127,6 +140,15 @@
    "fork": false,
    "stars": 1,
    "language": null,
+   "topics": []
+  },
+  {
+   "name": "codetype",
+   "url": "https://github.com/csharpmf/codetype",
+   "text": "codetype",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
    "topics": []
   },
   {
@@ -146,18 +168,18 @@
    "stars": 1,
    "language": "HTML",
    "topics": []
-  },
-  {
-   "name": "codetype",
-   "url": "https://github.com/csharpmf/codetype",
-   "text": "codetype",
-   "fork": false,
-   "stars": 1,
-   "language": "JavaScript",
-   "topics": []
   }
  ],
  "all": [
+  {
+   "name": "ascii",
+   "url": "https://github.com/csharpmf/ascii",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
   {
    "name": "dots",
    "url": "https://github.com/csharpmf/dots",
